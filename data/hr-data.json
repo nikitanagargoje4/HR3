@@ -1,0 +1,144 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "c56a7d8799d79a96bd917d2aea44a92cd3525c4313b14bf45467e40ee4a5b4b4b2d9cab3fe0aac89a56a4c00060a28226ef445e9969fce314e41a9fffd1b3ff4.6a2da20943931e46",
+      "email": "admin@hrconnect.com",
+      "firstName": "Admin",
+      "lastName": "User",
+      "role": "admin",
+      "departmentId": 1,
+      "position": "HR Director",
+      "phoneNumber": "123-456-7890",
+      "address": "123 Main St, Anytown, USA",
+      "joinDate": "2025-08-26T10:02:28.988Z",
+      "isActive": true,
+      "id": 1
+    },
+    {
+      "username": "hr",
+      "password": "4ed0c57d4e5b87cd80d3a2060e82c30e6e8cddea45e9655bd2eb471192c1e8bb6e7a15d7f8134c04dcbe56f5ee49b249f38a63ddcd4d81a64ca0c8c06aa67154.b1d6f9fdf91e77c8",
+      "email": "hr@hrconnect.com",
+      "firstName": "HR",
+      "lastName": "Manager",
+      "role": "hr",
+      "departmentId": 1,
+      "position": "HR Manager",
+      "phoneNumber": "123-456-7891",
+      "address": "124 Main St, Anytown, USA",
+      "joinDate": "2025-08-26T10:02:28.989Z",
+      "isActive": true,
+      "id": 2
+    },
+    {
+      "username": "manager",
+      "password": "f064cc778f9ee67f2a3b2d8a7a0e4a8f06e1b12e7d68b1cb0b5c87ca3ad13cefc8e22f3bb8a0d9f5ce78ca28ba9ecc20889c27b20e93917545a85979fc92987.9a3992ad0c5f4ce2",
+      "email": "manager@hrconnect.com",
+      "firstName": "Department",
+      "lastName": "Manager",
+      "role": "manager",
+      "departmentId": 2,
+      "position": "Engineering Manager",
+      "phoneNumber": "123-456-7892",
+      "address": "125 Main St, Anytown, USA",
+      "joinDate": "2025-08-26T10:02:28.994Z",
+      "isActive": true,
+      "id": 3
+    },
+    {
+      "username": "employee",
+      "password": "2d8e6f2a8dd8c5ec52e499bbc1415cff0ea8af36aca4cac16d8bcbe5c967f0cbf5af81f0c1b5ce23b1b7122dea5562d7c1b83d66a5d76deb7f092ab7df283e4.ba4b61d276ab9d68",
+      "email": "employee@hrconnect.com",
+      "firstName": "Regular",
+      "lastName": "Employee",
+      "role": "employee",
+      "departmentId": 2,
+      "position": "Software Developer",
+      "phoneNumber": "123-456-7893",
+      "address": "126 Main St, Anytown, USA",
+      "joinDate": "2025-08-26T10:02:28.995Z",
+      "isActive": false,
+      "id": 4
+    },
+    {
+      "username": "nikk8998",
+      "password": "6c07a5058fbdbc583e68f366cbbccc91375fc59d2a77b52bf9b97d0fb42f2961962b46edf14867760f20594de9379cff32cd3c0765a483690d60011306fee03b.78d9f47e9b43148eecfff84e84436c56",
+      "email": "nikita.nagargoje@cybeamtech.com",
+      "firstName": "Nikita",
+      "lastName": "Nagargoje",
+      "role": "employee",
+      "departmentId": 2,
+      "position": "Tester",
+      "phoneNumber": "8878990987",
+      "address": "pune",
+      "isActive": true,
+      "id": 5,
+      "joinDate": "2025-08-26T10:05:23.435Z"
+    },
+    {
+      "username": "muggu",
+      "password": "9e5da2c6b7bfc1e067eccf8d4b79a27bcdc1a57d79a29d4a36b636f5b8e0616e5d16dbd0d8bc80d13a862b35e69f2862ba47b0992b918981209a274cb77171d5.9e8be975d4b9ece2c141da9f1a07fb9c",
+      "email": "muggu@example.com",
+      "firstName": "mrugyaya",
+      "lastName": "Nagargoje",
+      "role": "admin",
+      "departmentId": 1,
+      "position": "manager",
+      "phoneNumber": "9098767898",
+      "address": "pune",
+      "isActive": true,
+      "id": 6,
+      "joinDate": "2025-08-26T10:07:20.611Z"
+    }
+  ],
+  "departments": [
+    {
+      "name": "Human Resources",
+      "description": "Manages employee relations, hiring, and company policies",
+      "id": 1
+    },
+    {
+      "name": "Engineering",
+      "description": "Software development and technical operations",
+      "id": 2
+    },
+    {
+      "name": "Marketing",
+      "description": "Handles brand awareness and promotional activities",
+      "id": 3
+    },
+    {
+      "name": "Testing React",
+      "description": "Manual Sw Testing",
+      "id": 5
+    },
+    {
+      "name": "Prompt",
+      "description": "AI",
+      "id": 6
+    },
+    {
+      "name": "Marketing",
+      "description": "Online Markeing",
+      "id": 7
+    }
+  ],
+  "attendanceRecords": [
+    {
+      "userId": 1,
+      "checkInTime": "2025-08-26T10:25:04.086Z",
+      "date": "2025-08-26T10:25:04.086Z",
+      "status": "present",
+      "notes": null,
+      "id": 1,
+      "checkOutTime": "2025-08-26T10:52:16.673Z"
+    }
+  ],
+  "leaveRequests": [],
+  "holidayRecords": [],
+  "currentUserId": 7,
+  "currentDepartmentId": 8,
+  "currentAttendanceId": 2,
+  "currentLeaveRequestId": 1,
+  "currentHolidayId": 1
+}
